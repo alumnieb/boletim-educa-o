@@ -20,6 +20,8 @@ O produto deve permitir localizar rapidamente uma pessoa, uma área ou uma notí
 
 Em Goiás, a entrada oferece duas redes: Secretaria de Estado da Educação de Goiás e Secretaria Municipal de Educação de Goiânia. A consulta inclui organograma, nomes de secretários, diretorias, superintendências, gerências e coordenações, além de fotos e e-mails profissionais quando divulgados publicamente. As notícias devem ser acompanhadas diariamente, à semelhança do boletim existente.
 
+A página inicial é um mapa clicável das 27 UFs, com acesso ao boletim. Cada UF abre um painel próprio. Enquanto não houver página de lideranças da UF, o painel mostra notícias já disponíveis no arquivo territorial e um aviso explícito de que a estrutura está em construção. O governo federal também aparece como entrada, com a mesma transparência sobre o que ainda falta mapear.
+
 Na página de Goiás, notícias e mudanças recentes vêm antes do diretório. A busca permanece separada por rede, mas deve incluir tanto as lideranças em destaque quanto os demais cargos dessa rede.
 
 ## Capabilities and Constraints
@@ -31,7 +33,7 @@ Na página de Goiás, notícias e mudanças recentes vêm antes do diretório. A
 - Atualizar notícias sem apresentar anúncio, meta ou previsão como resultado já alcançado.
 - Preservar a navegação e a consulta por rede, área, cargo e nome.
 - Não alterar o boletim Brasil/Mundo nem a página territorial dos polos como parte deste mapa, salvo nova orientação do usuário.
-- Está em aberto como as futuras páginas das outras UFs e do governo federal serão priorizadas e integradas à navegação.
+- A integração inicial lê as edições já publicadas no boletim e no radar territorial; não afirma atualização diária quando essas fontes estiverem desatualizadas.
 
 ## Brand Commitments
 
