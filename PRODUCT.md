@@ -20,7 +20,9 @@ O produto deve permitir localizar rapidamente uma pessoa, uma área ou uma notí
 
 Em Goiás, a entrada oferece duas redes: Secretaria de Estado da Educação de Goiás e Secretaria Municipal de Educação de Goiânia. A consulta inclui organograma, nomes de secretários, diretorias, superintendências, gerências e coordenações, além de fotos e e-mails profissionais quando divulgados publicamente. As notícias devem ser acompanhadas diariamente, à semelhança do boletim existente.
 
-A página inicial é um mapa clicável das 27 UFs, com acesso ao boletim. Cada UF abre um painel próprio. Enquanto não houver página de lideranças da UF, o painel mostra notícias já disponíveis no arquivo territorial e um aviso explícito de que a estrutura está em construção. O governo federal também aparece como entrada, com a mesma transparência sobre o que ainda falta mapear.
+A página inicial abre em Brasil, com a última edição nacional disponível. Mundo é uma visão editorial própria, sem vínculo geográfico no mapa. O mapa, o seletor e a lista das 27 UFs mudam o resumo e a edição completa na mesma página. Cada visão oferece navegação por data e a estrutura notícia, artigo acadêmico ("Para ler") e episódio de podcast. As notícias históricas do radar territorial aparecem na UF correspondente, sem artigos ou podcasts inventados para edições anteriores.
+
+Organogramas e nomes pertencem a uma área institucional separada das edições diárias. Goiás é o primeiro estado com redes e lideranças verificadas; as demais UFs indicam o estágio da apuração. O governo federal tem uma área institucional própria ainda em construção.
 
 Na página de Goiás, notícias e mudanças recentes vêm antes do diretório. A busca permanece separada por rede, mas deve incluir tanto as lideranças em destaque quanto os demais cargos dessa rede.
 
@@ -33,7 +35,7 @@ Na página de Goiás, notícias e mudanças recentes vêm antes do diretório. A
 - Atualizar notícias sem apresentar anúncio, meta ou previsão como resultado já alcançado.
 - Preservar a navegação e a consulta por rede, área, cargo e nome.
 - Não alterar o boletim Brasil/Mundo nem a página territorial dos polos como parte deste mapa, salvo nova orientação do usuário.
-- A integração inicial lê as edições já publicadas no boletim e no radar territorial; não afirma atualização diária quando essas fontes estiverem desatualizadas.
+- A integração inicial lê as edições já publicadas no boletim e no radar territorial; não afirma atualização diária quando essas fontes estiverem desatualizadas. Um arquivo de edições estaduais verificadas permite acrescentar as futuras tríades por UF e por dia sem alterar os históricos originais.
 
 ## Brand Commitments
 

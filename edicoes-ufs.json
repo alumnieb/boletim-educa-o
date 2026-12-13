@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "description": "Edições estaduais verificadas para o mapa. Cada registro futuro usa uf, editionDate, news, article e podcast. O arquivo territorial histórico permanece na fonte original.",
+  "editions": []
+}
